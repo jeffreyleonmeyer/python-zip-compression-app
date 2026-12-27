@@ -1,5 +1,5 @@
-from asyncio import wait
-from time import sleep
+# Python app to compress files into a .zip file
+# Created by: Jeffrey L Meyer, BS
 
 import FreeSimpleGUI as sg
 import zip_creator
